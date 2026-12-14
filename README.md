@@ -1,10 +1,8 @@
-# 출퇴근 위젯 (CommuteWidget)
-
-PT Korea PLUG HR 사이트의 출근·퇴근·석식 버튼을 바탕화면에서 바로 누를 수 있는 macOS 위젯입니다.
+# CommuteWidget
+PLUG HR 사이트의 출근·퇴근·석식 버튼을 바탕화면에서 바로 누를 수 있는 macOS 위젯입니다.
 총근무시간과 기준 근무시간도 함께 보여 줍니다.
 
 ## 다운로드
-
 👉 **[CommuteWidget.zip 받기 (최신 버전)](https://github.com/hveju/commute-widget/releases/latest/download/CommuteWidget.zip)**
 
 모든 버전: [Releases](https://github.com/hveju/commute-widget/releases)
